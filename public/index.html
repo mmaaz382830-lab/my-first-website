@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velvet Cup Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <nav class="nav">
+        <div class="brand">
+          <span class="brand-mark">VC</span>
+          <div>
+            <p id="cafe-name">Velvet Cup</p>
+            <span id="cafe-tagline">Crafted coffee and calm mornings</span>
+          </div>
+        </div>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#menu">Menu</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#story">Story</a>
+          <a href="#visit">Visit</a>
+          <a href="#reserve">Reserve</a>
+        </div>
+      </nav>
+
+      <div class="hero-backdrop"></div>
+      <div class="grain"></div>
+      <div class="floating floating-one"></div>
+      <div class="floating floating-two"></div>
+
+      <section class="hero-content reveal">
+        <p class="eyebrow">Neighborhood cafe concept</p>
+        <h1>Warm lights, slow pours, and a room full of good aroma.</h1>
+        <p class="hero-copy">
+          A full-stack cafe website with moving backgrounds, soft parallax, API-driven content, and reservation handling.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#menu">Explore Menu</a>
+          <a class="button button-secondary" href="#reserve">Reserve a Table</a>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="stats-strip reveal" id="about">
+        <div class="stats-grid" id="stats-grid"></div>
+      </section>
+
+      <section class="info-grid">
+        <article class="info-card reveal">
+          <span>Signature</span>
+          <h2>Rose Mocha</h2>
+          <p>Velvety espresso, cocoa, and a floral finish with soft foam art.</p>
+        </article>
+        <article class="info-card reveal">
+          <span>Fresh Bake</span>
+          <h2>Butter Croissant</h2>
+          <p>Oven-finished layers served warm every hour with small-batch jam.</p>
+        </article>
+        <article class="info-card reveal">
+          <span>Open Late</span>
+          <h2>Midnight Jazz</h2>
+          <p>Live acoustic evenings every Friday with dessert flights and candles.</p>
+        </article>
+      </section>
+
+      <section class="feature-section" id="story">
+        <div class="feature-image reveal">
+          <div class="image-frame frame-one"></div>
+        </div>
+        <div class="feature-copy reveal">
+          <p class="eyebrow">Our Story</p>
+          <h2>Designed like a modern hideaway with old soul charm.</h2>
+          <p id="story-copy">
+            Velvet Cup blends moody cafe aesthetics with clean modern layout.
+          </p>
+          <ul class="feature-list">
+            <li>Specialty beans roasted in small batches</li>
+            <li>Seasonal dessert board updated weekly</li>
+            <li>Natural textures, candlelight, and vinyl music nights</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="highlights-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Experience</p>
+          <h2>More than coffee. Built for mood, comfort, and repeat visits.</h2>
+        </div>
+        <div class="highlights-grid" id="highlights-grid"></div>
+      </section>
+
+      <section class="menu-section" id="menu">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Chef Picks</p>
+          <h2>Simple menu, strong mood, memorable flavors.</h2>
+        </div>
+        <div class="menu-grid" id="menu-grid"></div>
+      </section>
+
+      <section class="gallery-section" id="gallery">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Cafe Gallery</p>
+          <h2>Visual spaces that make the brand feel real.</h2>
+        </div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </section>
+
+      <section class="parallax-banner reveal">
+        <div class="banner-overlay"></div>
+        <div class="banner-copy">
+          <p class="eyebrow">Ambient Space</p>
+          <h2>Every corner is made for coffee, conversation, and pictures.</h2>
+        </div>
+      </section>
+
+      <section class="visit-section" id="visit">
+        <div class="hours-panel reveal">
+          <p class="eyebrow">Opening Hours</p>
+          <h2>Plan Your Visit</h2>
+          <div id="hours-list" class="hours-list"></div>
+        </div>
+        <div class="visit-card reveal">
+          <p class="eyebrow">Visit Us</p>
+          <h2>28 Cedar Lane, Brookfield</h2>
+          <p>Open daily with late-night coffee, desserts, and soft live music.</p>
+          <a class="button button-primary" href="#reserve">Reserve a Spot</a>
+        </div>
+      </section>
+
+      <section class="testimonials-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Guests Say</p>
+          <h2>Short reviews that add social proof to the cafe brand.</h2>
+        </div>
+        <div class="testimonials-grid" id="testimonials-grid"></div>
+      </section>
+
+      <section class="reserve-section" id="reserve">
+        <div class="reserve-copy reveal">
+          <p class="eyebrow">Reservation</p>
+          <h2>Book a table through the backend.</h2>
+          <p>Reservations are now saved to a local JSON file and shown below after submission.</p>
+        </div>
+        <form class="reserve-form reveal" id="reservation-form">
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="email" name="email" placeholder="Email address" required>
+          <input type="number" name="guests" min="1" max="12" placeholder="Guests" required>
+          <input type="datetime-local" name="date" required>
+          <textarea name="message" rows="4" placeholder="Any special request"></textarea>
+          <button class="button button-primary" type="submit">Send Reservation</button>
+          <p class="form-status" id="form-status"></p>
+        </form>
+      </section>
+
+      <section class="reservations-panel reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Latest Reservations</p>
+          <h2>Recent booking requests received by the backend.</h2>
+        </div>
+        <div class="reservations-list" id="reservations-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

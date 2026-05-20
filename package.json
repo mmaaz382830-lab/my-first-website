@@ -1,0 +1,13 @@
+{
+  "name": "velvet-cup-cafe",
+  "version": "1.0.0",
+  "description": "Cafe website with frontend and backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
